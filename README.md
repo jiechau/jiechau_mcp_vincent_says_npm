@@ -4,6 +4,10 @@ You always have something to ask Vincent—anything, everything—you just want 
 
 This is an MCP (Model Context Protocol) server that provides a tool to ask Vincent questions and get yes/no answers.
 
+<a href="https://glama.ai/mcp/servers/@jiechau/jiechau_mcp_vincent_says_npm">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jiechau/jiechau_mcp_vincent_says_npm/badge" alt="Vincent Says Server MCP server" />
+</a>
+
 ## Installation
 
 ```bash
